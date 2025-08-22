@@ -1,0 +1,3620 @@
+openapi: 3.1.0
+info:
+  title: OpenAPI definition
+  version: v0
+servers:
+- url: http://localhost:8080
+  description: Generated server url
+paths:
+  /hoa-don/update/{id}:
+    put:
+      tags:
+      - hoa-don-controller
+      operationId: updateInvoice
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/HoaDonRespone"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/HoaDonRespone"
+  /api/xuatxu/update/{id}:
+    put:
+      tags:
+      - xuat-xu-controller
+      operationId: update
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/XuatXu"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/XuatXu"
+  /api/thuonghieu/update/{id}:
+    put:
+      tags:
+      - thuong-hieu-controller
+      operationId: update_1
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ThuongHieu"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/ThuongHieu"
+  /api/san-phams/{id}:
+    get:
+      tags:
+      - san-pham-controller
+      operationId: getById
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/SanPhamRespone"
+    put:
+      tags:
+      - san-pham-controller
+      operationId: update_2
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SanPhamRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+    delete:
+      tags:
+      - san-pham-controller
+      operationId: delete
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+  /api/san-pham-chi-tiets/{id}:
+    get:
+      tags:
+      - spct-controller
+      operationId: getById_1
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/SanPhamChiTietRespone"
+    put:
+      tags:
+      - spct-controller
+      operationId: update_3
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SanPhamChiTietRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+    delete:
+      tags:
+      - spct-controller
+      operationId: delete_1
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+  /api/nhanvien/{id}:
+    get:
+      tags:
+      - nhan-vien-controller
+      operationId: getById_2
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/NhanVien"
+    put:
+      tags:
+      - nhan-vien-controller
+      operationId: update_4
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/NhanVienRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/NhanVienResponse"
+    delete:
+      tags:
+      - nhan-vien-controller
+      operationId: delete_2
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+  /api/nhanvien/changestatus/{id}:
+    put:
+      tags:
+      - nhan-vien-controller
+      operationId: changeStatus
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/NhanVienResponse"
+  /api/mausac/update/{id}:
+    put:
+      tags:
+      - mau-sac-controller
+      operationId: update_5
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/MauSacRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/MauSacRespone"
+  /api/kieudang/update/{id}:
+    put:
+      tags:
+      - kieu-dang-controller
+      operationId: update_6
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/KieuDangRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/KieuDangRespone"
+  /api/kichthuoc/update/{id}:
+    put:
+      tags:
+      - kich-thuoc-controller
+      operationId: update_7
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/KichThuocRespone"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/KichThuocRespone"
+  /api/khuyenmai/{id}:
+    get:
+      tags:
+      - khuyen-mai-controller
+      operationId: getById_3
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/KhuyenMaiRepone"
+    put:
+      tags:
+      - khuyen-mai-controller
+      operationId: update_8
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/KhuyenMaiRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/KhuyenMaiRepone"
+    delete:
+      tags:
+      - khuyen-mai-controller
+      operationId: delete_3
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+  /api/khach-hang/{id}:
+    get:
+      tags:
+      - khach-hang-controller
+      operationId: getKhachHangById
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+    put:
+      tags:
+      - khach-hang-controller
+      operationId: updateKhachHang
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/KhachHangRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+    delete:
+      tags:
+      - khach-hang-controller
+      operationId: deleteKhachHang
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+  /api/hoa-don-chi-tiet/update/{id}:
+    put:
+      tags:
+      - hoa-don-chi-tiet-controller
+      operationId: updateHoaDonChiTiet
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/HoaDonChiTietRespone"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/HoaDonChiTietRespone"
+  /api/danh-muc/update/{id}:
+    put:
+      tags:
+      - danh-muc-controller
+      operationId: update_9
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/DanhMucRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: string
+  /api/chat-lieu/update/{id}:
+    put:
+      tags:
+      - chat-lieu-controller
+      operationId: update_10
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ChatLieuRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: string
+  /hoa-don/create:
+    post:
+      tags:
+      - hoa-don-controller
+      operationId: createInvoice
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/HoaDonRespone"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/HoaDonRespone"
+  /api/xuatxu/create:
+    post:
+      tags:
+      - xuat-xu-controller
+      operationId: create
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/XuatXuRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/XuatXuRespone"
+  /api/update-password:
+    post:
+      tags:
+      - user-controller
+      operationId: updatePassword
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UpdatePassword"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: string
+  /api/thuonghieu/create:
+    post:
+      tags:
+      - thuong-hieu-controller
+      operationId: create_1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ThuongHieuRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/ThuongHieuRespone"
+  /api/san-phams:
+    get:
+      tags:
+      - san-pham-controller
+      operationId: search
+      parameters:
+      - name: q
+        in: query
+        required: false
+        schema:
+          type: string
+      - name: idDanhMuc
+        in: query
+        required: false
+        schema:
+          type: integer
+          format: int32
+      - name: idThuongHieu
+        in: query
+        required: false
+        schema:
+          type: integer
+          format: int32
+      - name: idKieuDang
+        in: query
+        required: false
+        schema:
+          type: integer
+          format: int32
+      - name: idChatLieu
+        in: query
+        required: false
+        schema:
+          type: integer
+          format: int32
+      - name: idXuatXu
+        in: query
+        required: false
+        schema:
+          type: integer
+          format: int32
+      - name: trangThai
+        in: query
+        required: false
+        schema:
+          type: boolean
+      - name: createdFrom
+        in: query
+        required: false
+        schema:
+          type: string
+          format: date-time
+      - name: createdTo
+        in: query
+        required: false
+        schema:
+          type: string
+          format: date-time
+      - name: page
+        in: query
+        description: Zero-based page index (0..N)
+        required: false
+        schema:
+          type: integer
+          default: 0
+          minimum: 0
+      - name: size
+        in: query
+        description: The size of the page to be returned
+        required: false
+        schema:
+          type: integer
+          default: 10
+          minimum: 1
+      - name: sort
+        in: query
+        description: "Sorting criteria in the format: property,(asc|desc). Default\
+          \ sort order is ascending. Multiple sort criteria are supported."
+        required: false
+        schema:
+          type: array
+          default:
+          - "ngayTao,DESC"
+          items:
+            type: string
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/SuccessResponseListSanPhamRespone"
+    post:
+      tags:
+      - san-pham-controller
+      operationId: create_2
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SanPhamRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+  /api/san-pham-chi-tiets:
+    get:
+      tags:
+      - spct-controller
+      operationId: search_1
+      parameters:
+      - name: q
+        in: query
+        required: false
+        schema:
+          type: string
+      - name: idSanPham
+        in: query
+        required: false
+        schema:
+          type: integer
+          format: int32
+      - name: idMauSac
+        in: query
+        required: false
+        schema:
+          type: integer
+          format: int32
+      - name: idKichThuoc
+        in: query
+        required: false
+        schema:
+          type: integer
+          format: int32
+      - name: minPrice
+        in: query
+        required: false
+        schema:
+          type: number
+      - name: maxPrice
+        in: query
+        required: false
+        schema:
+          type: number
+      - name: minSoLuong
+        in: query
+        required: false
+        schema:
+          type: integer
+          format: int32
+      - name: maxSoLuong
+        in: query
+        required: false
+        schema:
+          type: integer
+          format: int32
+      - name: trangThai
+        in: query
+        required: false
+        schema:
+          type: boolean
+      - name: createdFrom
+        in: query
+        required: false
+        schema:
+          type: string
+          format: date-time
+      - name: createdTo
+        in: query
+        required: false
+        schema:
+          type: string
+          format: date-time
+      - name: page
+        in: query
+        description: Zero-based page index (0..N)
+        required: false
+        schema:
+          type: integer
+          default: 0
+          minimum: 0
+      - name: size
+        in: query
+        description: The size of the page to be returned
+        required: false
+        schema:
+          type: integer
+          default: 10
+          minimum: 1
+      - name: sort
+        in: query
+        description: "Sorting criteria in the format: property,(asc|desc). Default\
+          \ sort order is ascending. Multiple sort criteria are supported."
+        required: false
+        schema:
+          type: array
+          default:
+          - "ngayTao,DESC"
+          items:
+            type: string
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/SuccessResponseListSanPhamChiTietRespone"
+    post:
+      tags:
+      - spct-controller
+      operationId: create_3
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SanPhamChiTietRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+  /api/offline-ban-hang/tinh-tien:
+    post:
+      tags:
+      - offline-ban-hang-controller
+      operationId: tinhTien
+      parameters:
+      - name: maGiamGia
+        in: query
+        required: false
+        schema:
+          type: string
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: array
+              items:
+                $ref: "#/components/schemas/HoaDonChiTietRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+                additionalProperties: {}
+  /api/offline-ban-hang/thanh-toan-tien-mat:
+    post:
+      tags:
+      - offline-ban-hang-controller
+      operationId: thanhToanTienMat
+      parameters:
+      - name: idHoaDon
+        in: query
+        required: true
+        schema:
+          type: integer
+          format: int32
+      - name: soTienNhan
+        in: query
+        required: true
+        schema:
+          type: number
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+                additionalProperties: {}
+  /api/offline-ban-hang/thanh-toan-pos:
+    post:
+      tags:
+      - offline-ban-hang-controller
+      operationId: thanhToanPOS
+      parameters:
+      - name: idHoaDon
+        in: query
+        required: true
+        schema:
+          type: integer
+          format: int32
+      - name: maThe
+        in: query
+        required: true
+        schema:
+          type: string
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+                additionalProperties: {}
+  /api/offline-ban-hang/hoa-don/tao:
+    post:
+      tags:
+      - offline-ban-hang-controller
+      operationId: taoHoaDonOffline
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/HoaDonOfflineRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/HoaDonOfflineRespone"
+  /api/offline-ban-hang/hoa-don/in/{idHoaDon}:
+    post:
+      tags:
+      - offline-ban-hang-controller
+      operationId: inHoaDon
+      parameters:
+      - name: idHoaDon
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: string
+  /api/offline-ban-hang/doi-tra/tao:
+    post:
+      tags:
+      - offline-ban-hang-controller
+      operationId: taoDonDoiTra
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/DoiTraRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/DoiTraRespone"
+  /api/offline-ban-hang/doi-tra/hoan-tien/{idDoiTra}:
+    post:
+      tags:
+      - offline-ban-hang-controller
+      operationId: hoanTien
+      parameters:
+      - name: idDoiTra
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: string
+  /api/offline-ban-hang/ca-lam-viec/ket-thuc:
+    post:
+      tags:
+      - offline-ban-hang-controller
+      operationId: ketThucCa
+      parameters:
+      - name: idCa
+        in: query
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: string
+  /api/offline-ban-hang/ca-lam-viec/bat-dau:
+    post:
+      tags:
+      - offline-ban-hang-controller
+      operationId: batDauCa
+      parameters:
+      - name: nhanVienId
+        in: query
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/CaLamViecRespone"
+  /api/nhanvien:
+    get:
+      tags:
+      - nhan-vien-controller
+      operationId: getAll
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/NhanVienResponse"
+    post:
+      tags:
+      - nhan-vien-controller
+      operationId: add
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/NhanVienRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/NhanVienResponse"
+  /api/mausac/create:
+    post:
+      tags:
+      - mau-sac-controller
+      operationId: create_4
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/MauSacRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/MauSacRespone"
+  /api/ma-giam-gia/update/{id}:
+    post:
+      tags:
+      - giam-gia-controller
+      operationId: update_11
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/MaGiamGia"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+  /api/ma-giam-gia/kiem-tra:
+    post:
+      tags:
+      - giam-gia-controller
+      operationId: kiemTraMa
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/KiemTraMaRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+  /api/ma-giam-gia/delete/{id}:
+    post:
+      tags:
+      - giam-gia-controller
+      operationId: delete_4
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: string
+  /api/ma-giam-gia/create:
+    post:
+      tags:
+      - giam-gia-controller
+      operationId: create_5
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/MaGiamGia"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+  /api/login:
+    post:
+      tags:
+      - user-controller
+      operationId: login
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/LoginRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+  /api/kieudang/create:
+    post:
+      tags:
+      - kieu-dang-controller
+      operationId: create_6
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/KieuDangRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/KieuDangRespone"
+  /api/kichthuoc/create:
+    post:
+      tags:
+      - kich-thuoc-controller
+      operationId: create_7
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/KichThuocRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/KichThuocRespone"
+  /api/khuyenmai:
+    get:
+      tags:
+      - khuyen-mai-controller
+      operationId: getAll_1
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/KhuyenMaiRepone"
+    post:
+      tags:
+      - khuyen-mai-controller
+      operationId: create_8
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/KhuyenMaiRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/KhuyenMaiRepone"
+  /api/khach-hang:
+    get:
+      tags:
+      - khach-hang-controller
+      operationId: getAllKhachHang
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/KhachHangResponse"
+    post:
+      tags:
+      - khach-hang-controller
+      operationId: createKhachHang
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/KhachHangRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+  /api/hoa-don-chi-tiet/create:
+    post:
+      tags:
+      - hoa-don-chi-tiet-controller
+      operationId: createHoaDonChiTiet
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/HoaDonChiTietRespone"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/HoaDonChiTietRespone"
+  /api/hinh-anh/create:
+    post:
+      tags:
+      - hinh-anh-controller
+      operationId: create_9
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/HinhAnhSanPhamRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/HinhAnhSanPhamRespone"
+  /api/forgot-password:
+    post:
+      tags:
+      - user-controller
+      operationId: forgotPassword
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ForgotPassword"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: string
+  /api/danh-muc/create:
+    post:
+      tags:
+      - danh-muc-controller
+      operationId: create_10
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/DanhMucRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/DanhMucRespone"
+  /api/create:
+    post:
+      tags:
+      - user-controller
+      operationId: createUser
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreateUserRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+  /api/chat-lieu/create:
+    post:
+      tags:
+      - chat-lieu-controller
+      operationId: create_11
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ChatLieuRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/ChatLieuRespone"
+  /api/ban-hang/them-gio:
+    post:
+      tags:
+      - ban-hang-controller
+      operationId: themVaoGio
+      parameters:
+      - name: idChiTietSp
+        in: query
+        required: true
+        schema:
+          type: integer
+          format: int32
+      - name: soLuong
+        in: query
+        required: true
+        schema:
+          type: integer
+          format: int32
+      - name: cartKey
+        in: query
+        required: true
+        schema:
+          type: string
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: string
+  /api/ban-hang/thanh-toan:
+    post:
+      tags:
+      - ban-hang-controller
+      operationId: thanhToan
+      parameters:
+      - name: cartKey
+        in: query
+        required: true
+        schema:
+          type: string
+      - name: phuongThucThanhToan
+        in: query
+        required: true
+        schema:
+          type: string
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: string
+  /api/ban-hang/create:
+    post:
+      tags:
+      - ban-hang-controller
+      operationId: taoHoaDonCho
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/HoaDonBanHangRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+  /api/ban-hang/ap-dung-ma:
+    post:
+      tags:
+      - ban-hang-controller
+      operationId: apDungMa
+      parameters:
+      - name: maGiamGia
+        in: query
+        required: true
+        schema:
+          type: string
+      - name: cartKey
+        in: query
+        required: true
+        schema:
+          type: string
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: string
+  /hoa-don/{id}:
+    get:
+      tags:
+      - hoa-don-controller
+      operationId: getInvoiceById
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/HoaDonRespone"
+  /hoa-don/status/{status}:
+    get:
+      tags:
+      - hoa-don-controller
+      operationId: getInvoicesByStatus
+      parameters:
+      - name: status
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/HoaDonRespone"
+  /hoa-don/all:
+    get:
+      tags:
+      - hoa-don-controller
+      operationId: getAllInvoices
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/HoaDonRespone"
+  /api:
+    get:
+      tags:
+      - user-controller
+      operationId: getAllUsers
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/UserRepresentation"
+  /api/{username}:
+    get:
+      tags:
+      - user-controller
+      operationId: getUser
+      parameters:
+      - name: username
+        in: path
+        required: true
+        schema:
+          type: string
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+  /api/xuatxu:
+    get:
+      tags:
+      - xuat-xu-controller
+      operationId: getAll_2
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/XuatXu"
+  /api/xuatxu/{id}:
+    get:
+      tags:
+      - xuat-xu-controller
+      operationId: getById_4
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/XuatXu"
+    delete:
+      tags:
+      - xuat-xu-controller
+      operationId: delete_5
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+  /api/thuonghieu:
+    get:
+      tags:
+      - thuong-hieu-controller
+      operationId: getAll_3
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/ThuongHieu"
+  /api/thuonghieu/{id}:
+    get:
+      tags:
+      - thuong-hieu-controller
+      operationId: getById_5
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/ThuongHieu"
+    delete:
+      tags:
+      - thuong-hieu-controller
+      operationId: delete_6
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+  /api/offline-ban-hang/hoa-don:
+    get:
+      tags:
+      - offline-ban-hang-controller
+      operationId: getAllHoaDonOffline
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/HoaDonOfflineRespone"
+  /api/offline-ban-hang/hoa-don/nhan-vien/{nhanVienId}:
+    get:
+      tags:
+      - offline-ban-hang-controller
+      operationId: getHoaDonByNhanVien
+      parameters:
+      - name: nhanVienId
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/HoaDonOfflineRespone"
+  /api/offline-ban-hang/hoa-don/ca-lam-viec/{caLamViecId}:
+    get:
+      tags:
+      - offline-ban-hang-controller
+      operationId: getHoaDonByCaLamViec
+      parameters:
+      - name: caLamViecId
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/HoaDonOfflineRespone"
+  /api/offline-ban-hang/doi-tra:
+    get:
+      tags:
+      - offline-ban-hang-controller
+      operationId: getAllDoiTra
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/DoiTraRespone"
+  /api/offline-ban-hang/doi-tra/hoa-don/{hoaDonId}:
+    get:
+      tags:
+      - offline-ban-hang-controller
+      operationId: getDoiTraByHoaDon
+      parameters:
+      - name: hoaDonId
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/DoiTraRespone"
+  /api/offline-ban-hang/ca-lam-viec:
+    get:
+      tags:
+      - offline-ban-hang-controller
+      operationId: getAllCaLamViec
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/CaLamViecRespone"
+  /api/offline-ban-hang/ca-lam-viec/doanh-thu:
+    get:
+      tags:
+      - offline-ban-hang-controller
+      operationId: tinhDoanhThuCa
+      parameters:
+      - name: idCa
+        in: query
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: number
+  /api/nhanvien/page:
+    get:
+      tags:
+      - nhan-vien-controller
+      operationId: getPage
+      parameters:
+      - name: page
+        in: query
+        required: false
+        schema:
+          type: integer
+          format: int32
+          default: 0
+      - name: size
+        in: query
+        required: false
+        schema:
+          type: integer
+          format: int32
+          default: 5
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/PageNhanVienResponse"
+  /api/mausac:
+    get:
+      tags:
+      - mau-sac-controller
+      operationId: getAll_4
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/MauSacRespone"
+  /api/mausac/{id}:
+    get:
+      tags:
+      - mau-sac-controller
+      operationId: getById_6
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/MauSac"
+    delete:
+      tags:
+      - mau-sac-controller
+      operationId: delete_7
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+  /api/ma-giam-gia:
+    get:
+      tags:
+      - giam-gia-controller
+      operationId: getAll_5
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/MaGiamGia"
+  /api/ma-giam-gia/search:
+    get:
+      tags:
+      - giam-gia-controller
+      operationId: timKiemVaLoc
+      parameters:
+      - name: maGiamGia
+        in: query
+        required: false
+        schema:
+          type: string
+      - name: giaTriGiam
+        in: query
+        required: false
+        schema:
+          type: number
+      - name: giaTriToiThieu
+        in: query
+        required: false
+        schema:
+          type: number
+      - name: ngayBatDau
+        in: query
+        required: false
+        schema:
+          type: string
+          format: date
+      - name: ngayHetHan
+        in: query
+        required: false
+        schema:
+          type: string
+          format: date
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/MaGiamGia"
+  /api/ma-giam-gia/detail/{id}:
+    get:
+      tags:
+      - giam-gia-controller
+      operationId: getById_7
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/MaGiamGia"
+  /api/kieudang:
+    get:
+      tags:
+      - kieu-dang-controller
+      operationId: getAll_6
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/KieuDangRespone"
+  /api/kieudang/{id}:
+    get:
+      tags:
+      - kieu-dang-controller
+      operationId: getById_8
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/KieuDang"
+    delete:
+      tags:
+      - kieu-dang-controller
+      operationId: delete_8
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+  /api/kichthuoc:
+    get:
+      tags:
+      - kich-thuoc-controller
+      operationId: getAll_7
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/KichThuocRespone"
+  /api/kichthuoc/{id}:
+    get:
+      tags:
+      - kich-thuoc-controller
+      operationId: getById_9
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/KichThuoc"
+    delete:
+      tags:
+      - kich-thuoc-controller
+      operationId: delete_9
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+  /api/khuyenmai/trang-thai/{trangThai}:
+    get:
+      tags:
+      - khuyen-mai-controller
+      operationId: getByTrangThai
+      parameters:
+      - name: trangThai
+        in: path
+        required: true
+        schema:
+          type: string
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/KhuyenMaiRepone"
+  /api/khuyenmai/search:
+    get:
+      tags:
+      - khuyen-mai-controller
+      operationId: search_2
+      parameters:
+      - name: keyword
+        in: query
+        required: true
+        schema:
+          type: string
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/KhuyenMaiRepone"
+  /api/hoa-don-chi-tiet/{id}:
+    get:
+      tags:
+      - hoa-don-chi-tiet-controller
+      operationId: getHoaDonChiTietById
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/HoaDonChiTietRespone"
+  /api/hoa-don-chi-tiet/by-hoa-don/{hoaDonId}:
+    get:
+      tags:
+      - hoa-don-chi-tiet-controller
+      operationId: getHoaDonChiTietsByHoaDonId
+      parameters:
+      - name: hoaDonId
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/HoaDonChiTietRespone"
+  /api/hoa-don-chi-tiet/all:
+    get:
+      tags:
+      - hoa-don-chi-tiet-controller
+      operationId: getAllHoaDonChiTiets
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/HoaDonChiTietRespone"
+  /api/hinh-anh/all:
+    get:
+      tags:
+      - hinh-anh-controller
+      operationId: getAll_8
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/HinhAnhSanPhamRespone"
+  /api/danh-muc:
+    get:
+      tags:
+      - danh-muc-controller
+      operationId: getAll_9
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/DanhMucRespone"
+  /api/danh-muc/{id}:
+    get:
+      tags:
+      - danh-muc-controller
+      operationId: findById
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/DanhMuc"
+    delete:
+      tags:
+      - danh-muc-controller
+      operationId: delete_10
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: string
+  /api/chat-lieu:
+    get:
+      tags:
+      - chat-lieu-controller
+      operationId: getAll_10
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/ChatLieuRespone"
+  /api/chat-lieu/{id}:
+    get:
+      tags:
+      - chat-lieu-controller
+      operationId: findById_1
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                $ref: "#/components/schemas/ChatLieu"
+    delete:
+      tags:
+      - chat-lieu-controller
+      operationId: delete_11
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: string
+  /api/ban-hang/san-pham:
+    get:
+      tags:
+      - ban-hang-controller
+      operationId: hienThiSanPham
+      parameters:
+      - name: idSanPham
+        in: query
+        required: false
+        schema:
+          type: integer
+          format: int32
+      - name: cartKey
+        in: query
+        required: false
+        schema:
+          type: string
+          default: gio-1
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: object
+                additionalProperties: {}
+  /api/ban-hang/phi-ship:
+    get:
+      tags:
+      - ban-hang-controller
+      operationId: getPhiShip
+      parameters:
+      - name: fromDistrictId
+        in: query
+        required: true
+        schema:
+          type: integer
+          format: int32
+      - name: toDistrictId
+        in: query
+        required: true
+        schema:
+          type: integer
+          format: int32
+      - name: wardCode
+        in: query
+        required: true
+        schema:
+          type: string
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: integer
+                format: int32
+  /api/ban-hang/dia-chi/xa:
+    get:
+      tags:
+      - ban-hang-controller
+      operationId: getXa
+      parameters:
+      - name: districtId
+        in: query
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  type: object
+                  additionalProperties: {}
+  /api/ban-hang/dia-chi/tinh:
+    get:
+      tags:
+      - ban-hang-controller
+      operationId: getTinh
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  type: object
+                  additionalProperties: {}
+  /api/ban-hang/dia-chi/huyen:
+    get:
+      tags:
+      - ban-hang-controller
+      operationId: getHuyen
+      parameters:
+      - name: provinceId
+        in: query
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: array
+                items:
+                  type: object
+                  additionalProperties: {}
+  /hoa-don/delete/{id}:
+    delete:
+      tags:
+      - hoa-don-controller
+      operationId: deleteInvoice
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: string
+  /api/hoa-don-chi-tiet/delete/{id}:
+    delete:
+      tags:
+      - hoa-don-chi-tiet-controller
+      operationId: deleteHoaDonChiTiet
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: string
+  /api/hinh-anh/delete/{id}:
+    delete:
+      tags:
+      - hinh-anh-controller
+      operationId: delete_12
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int32
+      responses:
+        "200":
+          description: OK
+          content:
+            '*/*':
+              schema:
+                type: string
+components:
+  schemas:
+    HoaDonRespone:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int32
+        maHoaDon:
+          type: string
+        ngayDat:
+          type: string
+          format: date-time
+        tongTien:
+          type: number
+          format: float
+        daGiamGiaKhuyenMai:
+          type: number
+          format: float
+        daGiamGiaLien:
+          type: number
+          format: float
+        ngayTao:
+          type: string
+          format: date-time
+        ngaySua:
+          type: string
+          format: date-time
+        trangThai:
+          type: integer
+          format: int32
+        tenKhachHang:
+          type: string
+        tenNhanVien:
+          type: string
+        tenPhuongThucThanhToan:
+          type: string
+        maGiamGiaCode:
+          type: string
+    XuatXu:
+      type: object
+      properties:
+        idXuatXu:
+          type: integer
+          format: int32
+        maXuatXu:
+          type: string
+        tenXuatXu:
+          type: string
+        moTa:
+          type: string
+    ThuongHieu:
+      type: object
+      properties:
+        idThuongHieu:
+          type: integer
+          format: int32
+        maThuongHieu:
+          type: string
+        tenThuongHieu:
+          type: string
+        moTa:
+          type: string
+        ngayTao:
+          type: string
+          format: date-time
+        ngaySua:
+          type: string
+          format: date-time
+        trangThai:
+          type: boolean
+    SanPhamRequest:
+      type: object
+      properties:
+        maSanPham:
+          type: string
+        tenSanPham:
+          type: string
+          minLength: 1
+        moTa:
+          type: string
+        trangThai:
+          type: boolean
+        idKieuDang:
+          type: integer
+          format: int32
+        idDanhMuc:
+          type: integer
+          format: int32
+        idThuongHieu:
+          type: integer
+          format: int32
+        idChatLieu:
+          type: integer
+          format: int32
+        idXuatXu:
+          type: integer
+          format: int32
+      required:
+      - idChatLieu
+      - idDanhMuc
+      - idKieuDang
+      - idThuongHieu
+      - idXuatXu
+      - tenSanPham
+    SanPhamChiTietRequest:
+      type: object
+      properties:
+        maSpct:
+          type: string
+          minLength: 1
+        idSanPham:
+          type: integer
+          format: int32
+        idKichThuoc:
+          type: integer
+          format: int32
+        idMauSac:
+          type: integer
+          format: int32
+        gia:
+          type: number
+        hinhAnh:
+          type: string
+        soLuong:
+          type: integer
+          format: int32
+          minimum: 0
+        trangThai:
+          type: boolean
+      required:
+      - gia
+      - idKichThuoc
+      - idMauSac
+      - idSanPham
+      - maSpct
+      - soLuong
+    NhanVienRequest:
+      type: object
+      properties:
+        tenDangNhap:
+          type: string
+          minLength: 1
+        matKhau:
+          type: string
+          minLength: 1
+        hoTen:
+          type: string
+          minLength: 1
+        email:
+          type: string
+          minLength: 1
+        chucVu:
+          type: string
+          minLength: 1
+        gioiTinh:
+          type: boolean
+        soDienThoai:
+          type: string
+          minLength: 1
+        canCuocCongDan:
+          type: string
+          minLength: 1
+        diaChi:
+          type: string
+          minLength: 1
+        ngaySinh:
+          type: string
+          format: date
+        ngayVaoLam:
+          type: string
+          format: date
+        trangThai:
+          type: boolean
+      required:
+      - canCuocCongDan
+      - chucVu
+      - diaChi
+      - email
+      - gioiTinh
+      - hoTen
+      - matKhau
+      - ngaySinh
+      - ngayVaoLam
+      - soDienThoai
+      - tenDangNhap
+    NhanVienResponse:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int32
+        tenDangNhap:
+          type: string
+        hoTen:
+          type: string
+        email:
+          type: string
+        chucVu:
+          type: string
+        gioiTinh:
+          type: boolean
+        soDienThoai:
+          type: string
+        canCuocCongDan:
+          type: string
+        diaChi:
+          type: string
+        ngaySinh:
+          type: string
+          format: date
+        ngayVaoLam:
+          type: string
+          format: date
+        trangThai:
+          type: boolean
+    MauSacRequest:
+      type: object
+      properties:
+        maMauSac:
+          type: string
+        tenMauSac:
+          type: string
+        trangThai:
+          type: boolean
+        moTa:
+          type: string
+        ngayTao:
+          type: string
+          format: date-time
+        ngaySua:
+          type: string
+          format: date-time
+    MauSacRespone:
+      type: object
+      properties:
+        idMauSac:
+          type: integer
+          format: int32
+        maMauSac:
+          type: string
+        tenMauSac:
+          type: string
+        trangThai:
+          type: boolean
+        moTa:
+          type: string
+        ngayTao:
+          type: string
+          format: date-time
+        ngaySua:
+          type: string
+          format: date-time
+    KieuDangRequest:
+      type: object
+      properties:
+        maKieuDang:
+          type: string
+        tenKieuDang:
+          type: string
+        moTa:
+          type: string
+    KieuDangRespone:
+      type: object
+      properties:
+        idKieuDang:
+          type: integer
+          format: int32
+        maKieuDang:
+          type: string
+        tenKieuDang:
+          type: string
+        moTa:
+          type: string
+    KichThuocRespone:
+      type: object
+      properties:
+        idKichThuoc:
+          type: integer
+          format: int32
+        maKichThuoc:
+          type: string
+        tenKichThuoc:
+          type: string
+        trangThai:
+          type: boolean
+    KhuyenMaiRequest:
+      type: object
+      properties:
+        maKhuyenMai:
+          type: string
+          minLength: 1
+        tenKhuyenMai:
+          type: string
+          minLength: 1
+        ngayBatDau:
+          type: string
+          format: date-time
+        ngayKetThuc:
+          type: string
+          format: date-time
+        soTienGiam:
+          type: number
+          minimum: 0.0
+        nguoiTao:
+          type: string
+          minLength: 1
+        moTa:
+          type: string
+          minLength: 1
+      required:
+      - maKhuyenMai
+      - moTa
+      - ngayBatDau
+      - ngayKetThuc
+      - nguoiTao
+      - soTienGiam
+      - tenKhuyenMai
+    KhuyenMaiRepone:
+      type: object
+      properties:
+        idKhuyenMai:
+          type: integer
+          format: int32
+        maKhuyenMai:
+          type: string
+        tenKhuyenMai:
+          type: string
+        ngayBatDau:
+          type: string
+          format: date-time
+        ngayKetThuc:
+          type: string
+          format: date-time
+        soTienGiam:
+          type: number
+        nguoiTao:
+          type: string
+        moTa:
+          type: string
+    KhachHangRequest:
+      type: object
+      properties:
+        tenKhachHang:
+          type: string
+        soDienThoai:
+          type: string
+        email:
+          type: string
+        diaChi:
+          type: string
+        matKhau:
+          type: string
+    HoaDonChiTietRespone:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int32
+        soLuong:
+          type: integer
+          format: int32
+        donGia:
+          type: number
+        tongTien:
+          type: number
+        ngayTao:
+          type: string
+          format: date-time
+        ngaySua:
+          type: string
+          format: date-time
+        hoaDonId:
+          type: integer
+          format: int32
+        sanPhamChiTietId:
+          type: integer
+          format: int32
+    DanhMucRequest:
+      type: object
+      properties:
+        maDanhMuc:
+          type: string
+        tenDanhMuc:
+          type: string
+        moTa:
+          type: string
+        trangThai:
+          type: boolean
+    ChatLieuRequest:
+      type: object
+      properties:
+        maChatLieu:
+          type: string
+        tenChatLieu:
+          type: string
+        moTa:
+          type: string
+    XuatXuRequest:
+      type: object
+      properties:
+        maXuatXu:
+          type: string
+        tenXuatXu:
+          type: string
+        moTa:
+          type: string
+    XuatXuRespone:
+      type: object
+      properties:
+        idXuatXu:
+          type: integer
+          format: int32
+        maXuatXu:
+          type: string
+        tenXuatXu:
+          type: string
+        moTa:
+          type: string
+    UpdatePassword:
+      type: object
+      properties:
+        username:
+          type: string
+        newPassword:
+          type: string
+    ThuongHieuRequest:
+      type: object
+      properties:
+        maThuongHieu:
+          type: string
+        tenThuongHieu:
+          type: string
+        trangThai:
+          type: boolean
+        moTa:
+          type: string
+        ngayTao:
+          type: string
+          format: date-time
+        ngaySua:
+          type: string
+          format: date-time
+    ThuongHieuRespone:
+      type: object
+      properties:
+        idThuongHieu:
+          type: integer
+          format: int32
+        maThuongHieu:
+          type: string
+        tenThuongHieu:
+          type: string
+        trangThai:
+          type: boolean
+        moTa:
+          type: string
+        ngayTao:
+          type: string
+          format: date-time
+        ngaySua:
+          type: string
+          format: date-time
+    HoaDonChiTietRequest:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int32
+        soLuong:
+          type: integer
+          format: int32
+        donGia:
+          type: number
+          format: double
+        tongTien:
+          type: number
+          format: double
+        ngayTao:
+          type: string
+          format: date-time
+        ngaySua:
+          type: string
+          format: date-time
+        hoaDonId:
+          type: integer
+          format: int32
+        sanPhamChiTietId:
+          type: integer
+          format: int32
+    HoaDonOfflineRequest:
+      type: object
+      properties:
+        nhanVienBanId:
+          type: integer
+          format: int32
+        caLamViecId:
+          type: integer
+          format: int32
+        khachHangId:
+          type: integer
+          format: int32
+        loaiBanHang:
+          type: string
+        ghiChu:
+          type: string
+        phuongThucThanhToanOffline:
+          type: string
+        soTienNhan:
+          type: number
+          format: float
+        maGiamGia:
+          type: string
+        danhSachSanPham:
+          type: array
+          items:
+            $ref: "#/components/schemas/HoaDonChiTietRequest"
+    CaLamViecRespone:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int32
+        nhanVien:
+          $ref: "#/components/schemas/NhanVienResponse"
+        gioBatDau:
+          type: string
+          format: date-time
+        gioKetThuc:
+          type: string
+          format: date-time
+        doanhThu:
+          type: number
+        trangThai:
+          type: string
+        ngayTao:
+          type: string
+          format: date-time
+        ngaySua:
+          type: string
+          format: date-time
+    HoaDonOfflineRespone:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int32
+        maHoaDon:
+          type: string
+        khachHang:
+          $ref: "#/components/schemas/KhachHangResponse"
+        nhanVienBan:
+          $ref: "#/components/schemas/NhanVienResponse"
+        caLamViec:
+          $ref: "#/components/schemas/CaLamViecRespone"
+        loaiBanHang:
+          type: string
+        ghiChu:
+          type: string
+        phuongThucThanhToanOffline:
+          type: string
+        soTienNhan:
+          type: number
+          format: float
+        soTienTraLai:
+          type: number
+          format: float
+        tongTien:
+          type: number
+          format: float
+        trangThai:
+          type: string
+        hoaDonChiTiets:
+          type: array
+          items:
+            $ref: "#/components/schemas/HoaDonChiTietRespone"
+    KhachHangResponse:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int32
+        tenKhachHang:
+          type: string
+        soDienThoai:
+          type: string
+        email:
+          type: string
+        diaChi:
+          type: string
+        ngayTao:
+          type: string
+          format: date-time
+        ngaySua:
+          type: string
+          format: date-time
+    DoiTraRequest:
+      type: object
+      properties:
+        hoaDonGocId:
+          type: integer
+          format: int32
+        lyDoDoiTra:
+          type: string
+        soTienHoan:
+          type: number
+        nhanVienXuLyId:
+          type: integer
+          format: int32
+    DoiTraRespone:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int32
+        hoaDonGoc:
+          $ref: "#/components/schemas/HoaDonRespone"
+        lyDoDoiTra:
+          type: string
+        soTienHoan:
+          type: number
+        ngayDoiTra:
+          type: string
+          format: date-time
+        trangThai:
+          type: string
+        ngayTao:
+          type: string
+          format: date-time
+        ngaySua:
+          type: string
+          format: date-time
+        nhanVienXuLy:
+          $ref: "#/components/schemas/NhanVienResponse"
+    MaGiamGia:
+      type: object
+      properties:
+        idMaGiamGia:
+          type: integer
+          format: int32
+        maGiamGia:
+          type: string
+        giaTriGiam:
+          type: number
+        giaTriToiThieu:
+          type: number
+        ngayBatDau:
+          type: string
+          format: date
+        ngayHetHan:
+          type: string
+          format: date
+        gioiHanSuDung:
+          type: integer
+          format: int32
+        soLanDaDung:
+          type: integer
+          format: int32
+        lichSu:
+          type: string
+    KiemTraMaRequest:
+      type: object
+      properties:
+        maGiamGia:
+          type: string
+        tongTien:
+          type: number
+        ngayHienTai:
+          type: string
+          format: date
+    LoginRequest:
+      type: object
+      properties:
+        username:
+          type: string
+        password:
+          type: string
+    KichThuocRequest:
+      type: object
+      properties:
+        maKichThuoc:
+          type: string
+        tenKichThuoc:
+          type: string
+        trangThai:
+          type: boolean
+    HinhAnhSanPhamRequest:
+      type: object
+      properties:
+        duongDanHinhAnh:
+          type: string
+        tenAnh:
+          type: string
+        idSanPhamChiTiet:
+          type: integer
+          format: int32
+    HinhAnhSanPhamRespone:
+      type: object
+      properties:
+        idHinhAnhSanPham:
+          type: integer
+          format: int32
+        duongDanHinhAnh:
+          type: string
+        tenAnh:
+          type: string
+    ForgotPassword:
+      type: object
+      properties:
+        username:
+          type: string
+    DanhMucRespone:
+      type: object
+      properties:
+        idDanhMuc:
+          type: integer
+          format: int32
+        maDanhMuc:
+          type: string
+        tenDanhMuc:
+          type: string
+        moTa:
+          type: string
+    CreateUserRequest:
+      type: object
+      properties:
+        username:
+          type: string
+        password:
+          type: string
+        email:
+          type: string
+        firstname:
+          type: string
+        lastname:
+          type: string
+    ChatLieuRespone:
+      type: object
+      properties:
+        idChatLieu:
+          type: integer
+          format: int32
+        maChatLieu:
+          type: string
+        tenChatLieu:
+          type: string
+        moTa:
+          type: string
+    HoaDonBanHangRequest:
+      type: object
+      properties:
+        idNhanVien:
+          type: integer
+          format: int32
+        idKhachHang:
+          type: integer
+          format: int32
+    CredentialRepresentation:
+      type: object
+      properties:
+        id:
+          type: string
+        type:
+          type: string
+        userLabel:
+          type: string
+        createdDate:
+          type: integer
+          format: int64
+        secretData:
+          type: string
+        credentialData:
+          type: string
+        priority:
+          type: integer
+          format: int32
+        value:
+          type: string
+        temporary:
+          type: boolean
+        device:
+          type: string
+          deprecated: true
+        hashedSaltedValue:
+          type: string
+          deprecated: true
+        salt:
+          type: string
+          deprecated: true
+        hashIterations:
+          type: integer
+          format: int32
+          deprecated: true
+        counter:
+          type: integer
+          format: int32
+          deprecated: true
+        algorithm:
+          type: string
+          deprecated: true
+        digits:
+          type: integer
+          format: int32
+          deprecated: true
+        period:
+          type: integer
+          format: int32
+          deprecated: true
+        config:
+          type: object
+          additionalProperties:
+            type: array
+            deprecated: true
+            items:
+              type: string
+              deprecated: true
+          deprecated: true
+          properties:
+            empty:
+              type: boolean
+    FederatedIdentityRepresentation:
+      type: object
+      properties:
+        identityProvider:
+          type: string
+        userId:
+          type: string
+        userName:
+          type: string
+    SocialLinkRepresentation:
+      type: object
+      properties:
+        socialProvider:
+          type: string
+        socialUserId:
+          type: string
+        socialUsername:
+          type: string
+    UserConsentRepresentation:
+      type: object
+      properties:
+        clientId:
+          type: string
+        grantedClientScopes:
+          type: array
+          items:
+            type: string
+        createdDate:
+          type: integer
+          format: int64
+        lastUpdatedDate:
+          type: integer
+          format: int64
+        grantedRealmRoles:
+          type: array
+          deprecated: true
+          items:
+            type: string
+            deprecated: true
+    UserRepresentation:
+      type: object
+      properties:
+        self:
+          type: string
+        id:
+          type: string
+        origin:
+          type: string
+        createdTimestamp:
+          type: integer
+          format: int64
+        username:
+          type: string
+        enabled:
+          type: boolean
+        totp:
+          type: boolean
+          deprecated: true
+        emailVerified:
+          type: boolean
+        firstName:
+          type: string
+        lastName:
+          type: string
+        email:
+          type: string
+        federationLink:
+          type: string
+        serviceAccountClientId:
+          type: string
+        attributes:
+          type: object
+          additionalProperties:
+            type: array
+            items:
+              type: string
+        credentials:
+          type: array
+          items:
+            $ref: "#/components/schemas/CredentialRepresentation"
+        disableableCredentialTypes:
+          type: array
+          items:
+            type: string
+          uniqueItems: true
+        requiredActions:
+          type: array
+          items:
+            type: string
+        federatedIdentities:
+          type: array
+          items:
+            $ref: "#/components/schemas/FederatedIdentityRepresentation"
+        realmRoles:
+          type: array
+          items:
+            type: string
+        clientRoles:
+          type: object
+          additionalProperties:
+            type: array
+            items:
+              type: string
+        clientConsents:
+          type: array
+          items:
+            $ref: "#/components/schemas/UserConsentRepresentation"
+        notBefore:
+          type: integer
+          format: int32
+        applicationRoles:
+          type: object
+          additionalProperties:
+            type: array
+            deprecated: true
+            items:
+              type: string
+              deprecated: true
+          deprecated: true
+        socialLinks:
+          type: array
+          deprecated: true
+          items:
+            $ref: "#/components/schemas/SocialLinkRepresentation"
+        groups:
+          type: array
+          items:
+            type: string
+        access:
+          type: object
+          additionalProperties:
+            type: boolean
+    PageMeta:
+      type: object
+      properties:
+        page:
+          type: integer
+          format: int32
+        size:
+          type: integer
+          format: int32
+        totalElements:
+          type: integer
+          format: int64
+        totalPages:
+          type: integer
+          format: int32
+        sort:
+          type: string
+        first:
+          type: boolean
+        last:
+          type: boolean
+        hasNext:
+          type: boolean
+        hasPrevious:
+          type: boolean
+    SanPhamRespone:
+      type: object
+      properties:
+        idSanPham:
+          type: integer
+          format: int32
+        maSanPham:
+          type: string
+        tenSanPham:
+          type: string
+        ngayTao:
+          type: string
+          format: date-time
+        ngaySua:
+          type: string
+          format: date-time
+        moTa:
+          type: string
+        trangThai:
+          type: boolean
+        kieuDangRespone:
+          $ref: "#/components/schemas/KieuDangRespone"
+        danhMucRespone:
+          $ref: "#/components/schemas/DanhMucRespone"
+        thuongHieuRespone:
+          $ref: "#/components/schemas/ThuongHieuRespone"
+        chatLieuRespone:
+          $ref: "#/components/schemas/ChatLieuRespone"
+        xuatXuRespone:
+          $ref: "#/components/schemas/XuatXuRespone"
+    SuccessResponseListSanPhamRespone:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            $ref: "#/components/schemas/SanPhamRespone"
+        meta:
+          $ref: "#/components/schemas/PageMeta"
+    SanPhamChiTietRespone:
+      type: object
+      properties:
+        idSpct:
+          type: integer
+          format: int32
+        maSpct:
+          type: string
+        sanPhamRespone:
+          $ref: "#/components/schemas/SanPhamRespone"
+        mauSacRespone:
+          $ref: "#/components/schemas/MauSacRespone"
+        kichThuocRespone:
+          $ref: "#/components/schemas/KichThuocRespone"
+        gia:
+          type: number
+        hinhAnh:
+          type: string
+        soLuong:
+          type: integer
+          format: int32
+        ngayTao:
+          type: string
+          format: date-time
+        ngaySua:
+          type: string
+          format: date-time
+        trangThai:
+          type: boolean
+    SuccessResponseListSanPhamChiTietRespone:
+      type: object
+      properties:
+        data:
+          type: array
+          items:
+            $ref: "#/components/schemas/SanPhamChiTietRespone"
+        meta:
+          $ref: "#/components/schemas/PageMeta"
+    NhanVien:
+      type: object
+      properties:
+        id:
+          type: integer
+          format: int32
+        tenDangNhap:
+          type: string
+        matKhau:
+          type: string
+        hoTen:
+          type: string
+        email:
+          type: string
+        chucVu:
+          type: string
+        gioiTinh:
+          type: boolean
+        soDienThoai:
+          type: string
+        canCuocCongDan:
+          type: string
+        diaChi:
+          type: string
+        ngaySinh:
+          type: string
+          format: date
+        ngayVaoLam:
+          type: string
+          format: date
+        trangThai:
+          type: boolean
+    PageNhanVienResponse:
+      type: object
+      properties:
+        totalElements:
+          type: integer
+          format: int64
+        totalPages:
+          type: integer
+          format: int32
+        first:
+          type: boolean
+        last:
+          type: boolean
+        size:
+          type: integer
+          format: int32
+        content:
+          type: array
+          items:
+            $ref: "#/components/schemas/NhanVienResponse"
+        number:
+          type: integer
+          format: int32
+        sort:
+          $ref: "#/components/schemas/SortObject"
+        numberOfElements:
+          type: integer
+          format: int32
+        pageable:
+          $ref: "#/components/schemas/PageableObject"
+        empty:
+          type: boolean
+    PageableObject:
+      type: object
+      properties:
+        offset:
+          type: integer
+          format: int64
+        sort:
+          $ref: "#/components/schemas/SortObject"
+        paged:
+          type: boolean
+        pageSize:
+          type: integer
+          format: int32
+        pageNumber:
+          type: integer
+          format: int32
+        unpaged:
+          type: boolean
+    SortObject:
+      type: object
+      properties:
+        empty:
+          type: boolean
+        sorted:
+          type: boolean
+        unsorted:
+          type: boolean
+    MauSac:
+      type: object
+      properties:
+        idMauSac:
+          type: integer
+          format: int32
+        maMauSac:
+          type: string
+        tenMauSac:
+          type: string
+        moTa:
+          type: string
+        ngayTao:
+          type: string
+          format: date-time
+        ngaySua:
+          type: string
+          format: date-time
+        trangThai:
+          type: boolean
+    KieuDang:
+      type: object
+      properties:
+        idKieuDang:
+          type: integer
+          format: int32
+        maKieuDang:
+          type: string
+        tenKieuDang:
+          type: string
+        moTa:
+          type: string
+    KichThuoc:
+      type: object
+      properties:
+        idKichThuoc:
+          type: integer
+          format: int32
+        maKichThuoc:
+          type: string
+        tenKichThuoc:
+          type: string
+        trangThai:
+          type: boolean
+    DanhMuc:
+      type: object
+      properties:
+        idDanhMuc:
+          type: integer
+          format: int32
+        maDanhMuc:
+          type: string
+        tenDanhMuc:
+          type: string
+        moTa:
+          type: string
+    ChatLieu:
+      type: object
+      properties:
+        idChatLieu:
+          type: integer
+          format: int32
+        maChatLieu:
+          type: string
+        tenChatLieu:
+          type: string
+        moTa:
+          type: string
